@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Gisela Alice Dance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Gisela<span>Alice</span></a>
+            
+<ul class="nav-menu">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="styles.html">Styles</a></li>
+    <li><a href="classes.html">Classes & Pricing</a></li>  <!-- ADD THIS LINE -->
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+            
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Dance <span>Gallery</span></h1>
+            <p>Capturing moments of movement, passion, and performance</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="section">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="performances">Performances</button>
+                <button class="filter-btn" data-filter="classes">Classes</button>
+                <button class="filter-btn" data-filter="workshops">Workshops</button>
+                <button class="filter-btn" data-filter="behind-scenes">Behind the Scenes</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Performance Images -->
+                <div class="gallery-item performances">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxhDMpHsu5NyEHS3cYM4PzPqlZML07--twyw&s" alt="Hip Hop Performance">
+                    <div class="gallery-overlay">
+                        <h3>Hip Hop Showcase 2025</h3>
+                        <p>Annual student performance</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item performances">
+                    <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Contemporary Performance">
+                    <div class="gallery-overlay">
+                        <h3>Contemporary Piece</h3>
+                        <p>"Echoes of Emotion"</p>
+                    </div>
+                </div>
+                
+                <!-- Class Images -->
+                <div class="gallery-item classes">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzduFiQtchejJv1HyaKHRs-ErjIv3fX5VFMg&s" alt="Latin Dance Class">
+                    <div class="gallery-overlay">
+                        <h3>Salsa Class</h3>
+                        <p>Beginner's session</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item classes">
+                    <img src="https://media.istockphoto.com/id/509257120/photo/the-two-modern-ballet-dancers.jpg?s=612x612&w=0&k=20&c=-cK6Y6j0vB4-OAaa-3EByDE6Nl8Vi9_588sx2lvh8rw=" alt="Ballet Class">
+                    <div class="gallery-overlay">
+                        <h3>Ballet Fundamentals</h3>
+                        <p>Morning class</p>
+                    </div>
+                </div>
+                
+                <!-- Workshop Images -->
+                <div class="gallery-item workshops">
+                    <img src="https://media.istockphoto.com/id/490581749/photo/contemporary-dance.jpg?s=612x612&w=0&k=20&c=wiBmZ_zqEKWH-4eI21G06fzhAa6H3zFaxUfpKK0Dn-g=" alt="Dance Workshop">
+                    <div class="gallery-overlay">
+                        <h3>Summer Workshop</h3>
+                        <p>Intensive training week</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item workshops">
+                    <img src="https://t4.ftcdn.net/jpg/02/00/77/75/360_F_200777569_Xl4WqZ8AGYNexs57jRJciIItMIMpBYtY.jpg" alt="Jazz Workshop">
+                    <div class="gallery-overlay">
+                        <h3>Jazz Workshop</h3>
+                        <p>Special guest instructor</p>
+                    </div>
+                </div>
+                
+                <!-- Behind the Scenes -->
+                <div class="gallery-item behind-scenes">
+                    <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Rehearsal">
+                    <div class="gallery-overlay">
+                        <h3>Dress Rehearsal</h3>
+                        <p>Preparing for show</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item behind-scenes">
+                    <img src="https://dance-insight.com/wp-content/uploads/2017/03/di_group_improv.png" alt="Choreography Session">
+                    <div class="gallery-overlay">
+                        <h3>Choreography Session</h3>
+                        <p>Creating new routines</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Gallery -->
+    <section class="section bg-dark">
+        <div class="container">
+            <h2 class="section-title">Video <span>Highlights</span></h2>
+            
+            <div class="video-highlights">
+                <div class="video-highlight">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3>Annual Showcase Highlights</h3>
+                </div>
+                
+                <div class="video-highlight">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3>Behind the Scenes: Choreography Process</h3>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="https://www.instagram.com/giselaalice.dance" target="_blank" class="btn btn-primary">More Videos on Instagram</a>
+                <a href="https://www.tiktok.com/@giselaalice.dance" target="_blank" class="btn btn-secondary">Follow on TikTok</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">Gisela Alice Dance</div>
+                    <p>Professional dance instruction for all levels. Join our community and discover the joy of movement.</p>
+                </div>
+                
+                <div class="footer-col">
+    <h4>Quick Links</h4>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="styles.html">Dance Styles</a></li>
+        <li><a href="classes.html">Classes & Pricing</a></li>  <!-- ADD THIS LINE -->
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</div>
+                
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/giselaalice.dance?igsh=MWk0MTlrN3FmcjgzaA%3D%3D&utm_source=qr" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@giselaalice.dance?_r=1&_t=ZS-91ycn97nyT9" target="_blank" class="social-link">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gisela Alice Dance. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
